@@ -1,5 +1,5 @@
 context:
-  version: "1.10.0"
+  version: "1.12.0"
 
 package:
   name: gcx
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/grafana/gcx/archive/v${{ version }}.tar.gz
-    sha256: e3f405927675e8e95c4bffc02e12a6c028457bb5ea860b40add307e949cfea67
+    sha256: 477d193599aaaa4d76d4a768804a55eb1b5975c9169bd89d5103c3b8b4f4301d
   - url: https://github.com/grafana/grafana/raw/refs/heads/main/LICENSE
     sha256: 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0
     target_directory: grafana-LICENSE
